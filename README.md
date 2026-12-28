@@ -1,10 +1,12 @@
-# Space Wallpapers
+# Space & Engineering Wallpapers
+
+[Space (96)](#space) · [Engineering (36)](#engineering) · [File index](#file-index)
+
+## Space
 
 96 wallpapers in album order from [Space Themed Wallpapers](https://imgur.com/a/space-themed-wallpapers-JqKh2) by MFeatherstone86, posted May 4, 2014. Artwork belongs to the respective creators.
 
-Each file is saved directly from Imgur without resizing or re-encoding. The decoded dimensions and file sizes match Imgur’s album metadata. Run `sha256sum -c SHA256SUMS` from this directory to verify your copy.
-
-## Gallery
+Each file is saved directly from Imgur without resizing or re-encoding. All 132 images match the pixel dimensions listed by Imgur. Eight engineering JPEGs (08, 11, 12, 16, 22, 23, 27 and 30) are each 18 bytes smaller than the listed size. Run `sha256sum -c SHA256SUMS` from this directory to verify your copy.
 
 Select a preview to open the full-resolution file. The [file index](#file-index) lists dimensions and Imgur links.
 
@@ -171,7 +173,76 @@ Select a preview to open the full-resolution file. The [file index](#file-index)
 </tr>
 </table>
 
+## Engineering
+
+36 wallpapers in album order from [/r/Engineering wallpapers](https://imgur.com/a/r-engineering-wallpapers-MxVaW). Select a preview for the full-resolution image.
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="engineering/01-OUcqfAE.jpeg"><img src="previews/engineering/01.jpg" alt="Engineering wallpaper 1" width="300"></a><br>01 · 2048x1365</td>
+<td align="center" width="33%"><a href="engineering/02-bAD35bm.jpeg"><img src="previews/engineering/02.jpg" alt="Engineering wallpaper 2" width="300"></a><br>02 · 1600x1067</td>
+<td align="center" width="33%"><a href="engineering/03-DPiie2E.jpeg"><img src="previews/engineering/03.jpg" alt="Engineering wallpaper 3" width="300"></a><br>03 · 3456x2304</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="engineering/04-ZwWSoNo.jpeg"><img src="previews/engineering/04.jpg" alt="Engineering wallpaper 4" width="300"></a><br>04 · 4272x2848</td>
+<td align="center" width="33%"><a href="engineering/05-hZEWZoc.jpeg"><img src="previews/engineering/05.jpg" alt="Engineering wallpaper 5" width="300"></a><br>05 · 3216x2136</td>
+<td align="center" width="33%"><a href="engineering/06-LBVPFan.jpeg"><img src="previews/engineering/06.jpg" alt="Engineering wallpaper 6" width="300"></a><br>06 · 1920x1200</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="engineering/07-WS574Gt.jpeg"><img src="previews/engineering/07.jpg" alt="Engineering wallpaper 7" width="300"></a><br>07 · 2500x1666</td>
+<td align="center" width="33%"><a href="engineering/08-zxcBwQb.jpeg"><img src="previews/engineering/08.jpg" alt="Engineering wallpaper 8" width="300"></a><br>08 · 1170x777</td>
+<td align="center" width="33%"><a href="engineering/09-zpHMTv7.jpeg"><img src="previews/engineering/09.jpg" alt="Engineering wallpaper 9" width="300"></a><br>09 · 3188x2014</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="engineering/10-u03rUPj.jpeg"><img src="previews/engineering/10.jpg" alt="Engineering wallpaper 10" width="300"></a><br>10 · 3204x2136</td>
+<td align="center" width="33%"><a href="engineering/11-MLP7r2l.jpeg"><img src="previews/engineering/11.jpg" alt="Engineering wallpaper 11" width="300"></a><br>11 · 3220x1886</td>
+<td align="center" width="33%"><a href="engineering/12-3AJj9iz.jpeg"><img src="previews/engineering/12.jpg" alt="Engineering wallpaper 12" width="300"></a><br>12 · 3008x1493</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="engineering/13-rwz2pSJ.jpeg"><img src="previews/engineering/13.jpg" alt="Engineering wallpaper 13" width="300"></a><br>13 · 4000x3000</td>
+<td align="center" width="33%"><a href="engineering/14-MWuGADy.jpeg"><img src="previews/engineering/14.jpg" alt="Engineering wallpaper 14" width="300"></a><br>14 · 2540x1694</td>
+<td align="center" width="33%"><a href="engineering/15-rIOgiBH.jpeg"><img src="previews/engineering/15.jpg" alt="Engineering wallpaper 15" width="300"></a><br>15 · 1920x1280</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="engineering/16-szqw4LP.jpeg"><img src="previews/engineering/16.jpg" alt="Engineering wallpaper 16" width="300"></a><br>16 · 2500x1406</td>
+<td align="center" width="33%"><a href="engineering/17-fzGUx66.jpeg"><img src="previews/engineering/17.jpg" alt="Engineering wallpaper 17" width="300"></a><br>17 · 3192x2124</td>
+<td align="center" width="33%"><a href="engineering/18-SAdzv1h.jpeg"><img src="previews/engineering/18.jpg" alt="Engineering wallpaper 18" width="300"></a><br>18 · 3000x1955</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="engineering/19-NJLJFLZ.jpeg"><img src="previews/engineering/19.jpg" alt="Engineering wallpaper 19" width="300"></a><br>19 · 2979x2280</td>
+<td align="center" width="33%"><a href="engineering/20-zHwLNGN.jpeg"><img src="previews/engineering/20.jpg" alt="Engineering wallpaper 20" width="300"></a><br>20 · 2707x1800</td>
+<td align="center" width="33%"><a href="engineering/21-pMb2aF5.jpeg"><img src="previews/engineering/21.jpg" alt="Engineering wallpaper 21" width="300"></a><br>21 · 2916x1944</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="engineering/22-cuhbECJ.jpeg"><img src="previews/engineering/22.jpg" alt="Engineering wallpaper 22" width="300"></a><br>22 · 2400x1600</td>
+<td align="center" width="33%"><a href="engineering/23-KfmaNhy.jpeg"><img src="previews/engineering/23.jpg" alt="Engineering wallpaper 23" width="300"></a><br>23 · 1920x1080</td>
+<td align="center" width="33%"><a href="engineering/24-UZkMtLM.jpeg"><img src="previews/engineering/24.jpg" alt="Engineering wallpaper 24" width="300"></a><br>24 · 3888x2592</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="engineering/25-lm4Jk1f.jpeg"><img src="previews/engineering/25.jpg" alt="Engineering wallpaper 25" width="300"></a><br>25 · 1920x1080</td>
+<td align="center" width="33%"><a href="engineering/26-FaDr4Fx.jpeg"><img src="previews/engineering/26.jpg" alt="Engineering wallpaper 26" width="300"></a><br>26 · 2951x1970</td>
+<td align="center" width="33%"><a href="engineering/27-nfcsHbx.jpeg"><img src="previews/engineering/27.jpg" alt="Engineering wallpaper 27" width="300"></a><br>27 · 1920x1200</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="engineering/28-C0oRgPF.jpeg"><img src="previews/engineering/28.jpg" alt="Engineering wallpaper 28" width="300"></a><br>28 · 3612x2407</td>
+<td align="center" width="33%"><a href="engineering/29-D2CrdE8.jpeg"><img src="previews/engineering/29.jpg" alt="Engineering wallpaper 29" width="300"></a><br>29 · 2448x1836</td>
+<td align="center" width="33%"><a href="engineering/30-BvbTHWp.jpeg"><img src="previews/engineering/30.jpg" alt="Engineering wallpaper 30" width="300"></a><br>30 · 2700x2025</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="engineering/31-QIMS2Kj.jpeg"><img src="previews/engineering/31.jpg" alt="Engineering wallpaper 31" width="300"></a><br>31 · 3200x1800</td>
+<td align="center" width="33%"><a href="engineering/32-yfEeqTn.jpeg"><img src="previews/engineering/32.jpg" alt="Engineering wallpaper 32" width="300"></a><br>32 · 2988x1992</td>
+<td align="center" width="33%"><a href="engineering/33-g3gxjsG.jpeg"><img src="previews/engineering/33.jpg" alt="Engineering wallpaper 33" width="300"></a><br>33 · 3507x2785</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="engineering/34-nha3maP.jpeg"><img src="previews/engineering/34.jpg" alt="Engineering wallpaper 34" width="300"></a><br>34 · 3872x2592</td>
+<td align="center" width="33%"><a href="engineering/35-9I37zIR.jpeg"><img src="previews/engineering/35.jpg" alt="Engineering wallpaper 35" width="300"></a><br>35 · 2048x1356</td>
+<td align="center" width="33%"><a href="engineering/36-uF3oowy.jpeg"><img src="previews/engineering/36.jpg" alt="Engineering wallpaper 36" width="300"></a><br>36 · 3664x1987</td>
+</tr>
+</table>
+
 ## File index
+
+### Space files
 
 | Wallpaper | Pixels | Source |
 | --- | --- | --- |
@@ -271,3 +342,44 @@ Select a preview to open the full-resolution file. The [file index](#file-index)
 | [94-CatsEyeNebula2-mlaj1wZ.jpeg](94-CatsEyeNebula2-mlaj1wZ.jpeg) | 2048x1152 | [Imgur](https://i.imgur.com/mlaj1wZ.jpeg) |
 | [95-Eclipse-J8M6Dp5.jpeg](95-Eclipse-J8M6Dp5.jpeg) | 2048x1152 | [Imgur](https://i.imgur.com/J8M6Dp5.jpeg) |
 | [96-Universe-f9ecfpS.jpeg](96-Universe-f9ecfpS.jpeg) | 2047x1279 | [Imgur](https://i.imgur.com/f9ecfpS.jpeg) |
+
+### Engineering files
+
+| Wallpaper | Pixels | Source |
+| --- | --- | --- |
+| [01-OUcqfAE.jpeg](engineering/01-OUcqfAE.jpeg) | 2048x1365 | [Imgur](https://i.imgur.com/OUcqfAE.jpeg) |
+| [02-bAD35bm.jpeg](engineering/02-bAD35bm.jpeg) | 1600x1067 | [Imgur](https://i.imgur.com/bAD35bm.jpeg) |
+| [03-DPiie2E.jpeg](engineering/03-DPiie2E.jpeg) | 3456x2304 | [Imgur](https://i.imgur.com/DPiie2E.jpeg) |
+| [04-ZwWSoNo.jpeg](engineering/04-ZwWSoNo.jpeg) | 4272x2848 | [Imgur](https://i.imgur.com/ZwWSoNo.jpeg) |
+| [05-hZEWZoc.jpeg](engineering/05-hZEWZoc.jpeg) | 3216x2136 | [Imgur](https://i.imgur.com/hZEWZoc.jpeg) |
+| [06-LBVPFan.jpeg](engineering/06-LBVPFan.jpeg) | 1920x1200 | [Imgur](https://i.imgur.com/LBVPFan.jpeg) |
+| [07-WS574Gt.jpeg](engineering/07-WS574Gt.jpeg) | 2500x1666 | [Imgur](https://i.imgur.com/WS574Gt.jpeg) |
+| [08-zxcBwQb.jpeg](engineering/08-zxcBwQb.jpeg) | 1170x777 | [Imgur](https://i.imgur.com/zxcBwQb.jpeg) |
+| [09-zpHMTv7.jpeg](engineering/09-zpHMTv7.jpeg) | 3188x2014 | [Imgur](https://i.imgur.com/zpHMTv7.jpeg) |
+| [10-u03rUPj.jpeg](engineering/10-u03rUPj.jpeg) | 3204x2136 | [Imgur](https://i.imgur.com/u03rUPj.jpeg) |
+| [11-MLP7r2l.jpeg](engineering/11-MLP7r2l.jpeg) | 3220x1886 | [Imgur](https://i.imgur.com/MLP7r2l.jpeg) |
+| [12-3AJj9iz.jpeg](engineering/12-3AJj9iz.jpeg) | 3008x1493 | [Imgur](https://i.imgur.com/3AJj9iz.jpeg) |
+| [13-rwz2pSJ.jpeg](engineering/13-rwz2pSJ.jpeg) | 4000x3000 | [Imgur](https://i.imgur.com/rwz2pSJ.jpeg) |
+| [14-MWuGADy.jpeg](engineering/14-MWuGADy.jpeg) | 2540x1694 | [Imgur](https://i.imgur.com/MWuGADy.jpeg) |
+| [15-rIOgiBH.jpeg](engineering/15-rIOgiBH.jpeg) | 1920x1280 | [Imgur](https://i.imgur.com/rIOgiBH.jpeg) |
+| [16-szqw4LP.jpeg](engineering/16-szqw4LP.jpeg) | 2500x1406 | [Imgur](https://i.imgur.com/szqw4LP.jpeg) |
+| [17-fzGUx66.jpeg](engineering/17-fzGUx66.jpeg) | 3192x2124 | [Imgur](https://i.imgur.com/fzGUx66.jpeg) |
+| [18-SAdzv1h.jpeg](engineering/18-SAdzv1h.jpeg) | 3000x1955 | [Imgur](https://i.imgur.com/SAdzv1h.jpeg) |
+| [19-NJLJFLZ.jpeg](engineering/19-NJLJFLZ.jpeg) | 2979x2280 | [Imgur](https://i.imgur.com/NJLJFLZ.jpeg) |
+| [20-zHwLNGN.jpeg](engineering/20-zHwLNGN.jpeg) | 2707x1800 | [Imgur](https://i.imgur.com/zHwLNGN.jpeg) |
+| [21-pMb2aF5.jpeg](engineering/21-pMb2aF5.jpeg) | 2916x1944 | [Imgur](https://i.imgur.com/pMb2aF5.jpeg) |
+| [22-cuhbECJ.jpeg](engineering/22-cuhbECJ.jpeg) | 2400x1600 | [Imgur](https://i.imgur.com/cuhbECJ.jpeg) |
+| [23-KfmaNhy.jpeg](engineering/23-KfmaNhy.jpeg) | 1920x1080 | [Imgur](https://i.imgur.com/KfmaNhy.jpeg) |
+| [24-UZkMtLM.jpeg](engineering/24-UZkMtLM.jpeg) | 3888x2592 | [Imgur](https://i.imgur.com/UZkMtLM.jpeg) |
+| [25-lm4Jk1f.jpeg](engineering/25-lm4Jk1f.jpeg) | 1920x1080 | [Imgur](https://i.imgur.com/lm4Jk1f.jpeg) |
+| [26-FaDr4Fx.jpeg](engineering/26-FaDr4Fx.jpeg) | 2951x1970 | [Imgur](https://i.imgur.com/FaDr4Fx.jpeg) |
+| [27-nfcsHbx.jpeg](engineering/27-nfcsHbx.jpeg) | 1920x1200 | [Imgur](https://i.imgur.com/nfcsHbx.jpeg) |
+| [28-C0oRgPF.jpeg](engineering/28-C0oRgPF.jpeg) | 3612x2407 | [Imgur](https://i.imgur.com/C0oRgPF.jpeg) |
+| [29-D2CrdE8.jpeg](engineering/29-D2CrdE8.jpeg) | 2448x1836 | [Imgur](https://i.imgur.com/D2CrdE8.jpeg) |
+| [30-BvbTHWp.jpeg](engineering/30-BvbTHWp.jpeg) | 2700x2025 | [Imgur](https://i.imgur.com/BvbTHWp.jpeg) |
+| [31-QIMS2Kj.jpeg](engineering/31-QIMS2Kj.jpeg) | 3200x1800 | [Imgur](https://i.imgur.com/QIMS2Kj.jpeg) |
+| [32-yfEeqTn.jpeg](engineering/32-yfEeqTn.jpeg) | 2988x1992 | [Imgur](https://i.imgur.com/yfEeqTn.jpeg) |
+| [33-g3gxjsG.jpeg](engineering/33-g3gxjsG.jpeg) | 3507x2785 | [Imgur](https://i.imgur.com/g3gxjsG.jpeg) |
+| [34-nha3maP.jpeg](engineering/34-nha3maP.jpeg) | 3872x2592 | [Imgur](https://i.imgur.com/nha3maP.jpeg) |
+| [35-9I37zIR.jpeg](engineering/35-9I37zIR.jpeg) | 2048x1356 | [Imgur](https://i.imgur.com/9I37zIR.jpeg) |
+| [36-uF3oowy.jpeg](engineering/36-uF3oowy.jpeg) | 3664x1987 | [Imgur](https://i.imgur.com/uF3oowy.jpeg) |
