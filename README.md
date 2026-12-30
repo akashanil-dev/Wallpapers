@@ -1,15 +1,44 @@
 # Wallpapers
 
-Browse 652 wallpapers. Select any preview to open the full image. The [file index](#file-index) lists dimensions and links to Imgur. New selections follow the source album numbers, so gaps are intentional.
+Browse 664 wallpapers. Select any preview to open the full image. The [file index](#file-index) lists dimensions and source links. Imgur selections follow the source album numbers, so gaps are intentional.
 
 | Gallery | Wallpapers | Originals |
 | --- | ---: | --- |
-| [Space](#space) | 128 | [space/](space/) |
+| [Space](#space) | 140 | [space/](space/) |
 | [Engineering](#engineering) | 45 | [engineering/](engineering/) |
 | [Aviation](#aviation) | 133 | [aviation/](aviation/) |
 | [Nature](#nature) | 346 | [nature/](nature/) |
 
 ## Space
+
+### Artemis II
+
+[12 wallpapers at 3840 × 2160](space/artemis-ii/) · [Photo credits](space/artemis-ii/README.md)
+
+Photography from the [NASA Image and Video Library](https://images.nasa.gov/). [JadenMajid](https://github.com/JadenMajid) selected and formatted the [4K wallpapers](https://github.com/JadenMajid/artemis-ii-wallpapers/tree/375dfa5547e517ff57ca98dacb3d3076a38bc189/landscape/16_9/3840x2160). The upstream project uses [CC0 1.0](https://github.com/JadenMajid/artemis-ii-wallpapers/blob/375dfa5547e517ff57ca98dacb3d3076a38bc189/LICENSE).
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="space/artemis-ii/artemis-ii-standby-moon.jpg"><img src="previews/space/artemis-ii/artemis-ii-standby-moon.jpg" alt="Moonrise at the pad" width="300"></a><br>Moonrise at the pad</td>
+<td align="center" width="33%"><a href="space/artemis-ii/artemis-ii-standby-sunrise.JPG"><img src="previews/space/artemis-ii/artemis-ii-standby-sunrise.JPG" alt="Sunrise at Kennedy" width="300"></a><br>Sunrise at Kennedy</td>
+<td align="center" width="33%"><a href="space/artemis-ii/artemis-ii-launch.jpg"><img src="previews/space/artemis-ii/artemis-ii-launch.jpg" alt="Liftoff" width="300"></a><br>Liftoff</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="space/artemis-ii/artemis-ii-launch-arc.jpg"><img src="previews/space/artemis-ii/artemis-ii-launch-arc.jpg" alt="Climbing through the sky" width="300"></a><br>Climbing through the sky</td>
+<td align="center" width="33%"><a href="space/artemis-ii/artemis-ii-looking-home.jpg"><img src="previews/space/artemis-ii/artemis-ii-looking-home.jpg" alt="Looking home" width="300"></a><br>Looking home</td>
+<td align="center" width="33%"><a href="space/artemis-ii/artemis-ii-earth-terminator-sliver.jpg"><img src="previews/space/artemis-ii/artemis-ii-earth-terminator-sliver.jpg" alt="Crescent Earth" width="300"></a><br>Crescent Earth</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="space/artemis-ii/artemis-ii-capsule-moon-earth.jpg"><img src="previews/space/artemis-ii/artemis-ii-capsule-moon-earth.jpg" alt="Orion, Moon and Earth" width="300"></a><br>Orion, Moon and Earth</td>
+<td align="center" width="33%"><a href="space/artemis-ii/artemis-ii-lunar-terminator.jpg"><img src="previews/space/artemis-ii/artemis-ii-lunar-terminator.jpg" alt="Shadows along the terminator" width="300"></a><br>Shadows along the terminator</td>
+<td align="center" width="33%"><a href="space/artemis-ii/artemis-ii-moon-horizon.jpg"><img src="previews/space/artemis-ii/artemis-ii-moon-horizon.jpg" alt="Lunar horizon" width="300"></a><br>Lunar horizon</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="space/artemis-ii/artemis-ii-earthset-close.jpg"><img src="previews/space/artemis-ii/artemis-ii-earthset-close.jpg" alt="Earthset" width="300"></a><br>Earthset</td>
+<td align="center" width="33%"><a href="space/artemis-ii/artemis-ii-solar-eclipse.jpg"><img src="previews/space/artemis-ii/artemis-ii-solar-eclipse.jpg" alt="Solar eclipse" width="300"></a><br>Solar eclipse</td>
+<td align="center" width="33%"><a href="space/artemis-ii/artemis-ii-solar-eclipse-bw.jpg"><img src="previews/space/artemis-ii/artemis-ii-solar-eclipse-bw.jpg" alt="First light at the lunar limb" width="300"></a><br>First light at the lunar limb</td>
+</tr>
+</table>
 
 [Space Themed Wallpapers](https://imgur.com/a/JqKh2) by MFeatherstone86
 
@@ -1225,7 +1254,7 @@ Browse 652 wallpapers. Select any preview to open the full image. The [file inde
 
 ## File index
 
-Originals are saved as served by Imgur. Only the previews are resized. Run `sha256sum -c SHA256SUMS` from the repository root to verify the files. Images belong to their respective creators. Imgur sometimes serves files with different byte counts from its album metadata. Checksums refer to the downloaded files.
+Originals are saved as supplied by each source. Only the previews are resized. Run `sha256sum -c SHA256SUMS` from the repository root to verify the files. Images belong to their respective creators. Imgur sometimes serves files with different byte counts from its album metadata. Checksums refer to the downloaded files.
 
 
 
@@ -1233,6 +1262,18 @@ Originals are saved as served by Imgur. Only the previews are resized. Run `sha2
 
 | Wallpaper | Pixels | Source |
 | --- | --- | --- |
+| [artemis-ii-standby-moon.jpg](space/artemis-ii/artemis-ii-standby-moon.jpg) | 3840×2160 | [JadenMajid / NASA](https://github.com/JadenMajid/artemis-ii-wallpapers/blob/375dfa5547e517ff57ca98dacb3d3076a38bc189/landscape/16_9/3840x2160/artemis-ii-standby-moon.jpg) |
+| [artemis-ii-standby-sunrise.JPG](space/artemis-ii/artemis-ii-standby-sunrise.JPG) | 3840×2160 | [JadenMajid / NASA](https://github.com/JadenMajid/artemis-ii-wallpapers/blob/375dfa5547e517ff57ca98dacb3d3076a38bc189/landscape/16_9/3840x2160/artemis-ii-standby-sunrise.JPG) |
+| [artemis-ii-launch.jpg](space/artemis-ii/artemis-ii-launch.jpg) | 3840×2160 | [JadenMajid / NASA](https://github.com/JadenMajid/artemis-ii-wallpapers/blob/375dfa5547e517ff57ca98dacb3d3076a38bc189/landscape/16_9/3840x2160/artemis-ii-launch.jpg) |
+| [artemis-ii-launch-arc.jpg](space/artemis-ii/artemis-ii-launch-arc.jpg) | 3840×2160 | [JadenMajid / NASA](https://github.com/JadenMajid/artemis-ii-wallpapers/blob/375dfa5547e517ff57ca98dacb3d3076a38bc189/landscape/16_9/3840x2160/artemis-ii-launch-arc.jpg) |
+| [artemis-ii-looking-home.jpg](space/artemis-ii/artemis-ii-looking-home.jpg) | 3840×2160 | [JadenMajid / NASA](https://github.com/JadenMajid/artemis-ii-wallpapers/blob/375dfa5547e517ff57ca98dacb3d3076a38bc189/landscape/16_9/3840x2160/artemis-ii-looking-home.jpg) |
+| [artemis-ii-earth-terminator-sliver.jpg](space/artemis-ii/artemis-ii-earth-terminator-sliver.jpg) | 3840×2160 | [JadenMajid / NASA](https://github.com/JadenMajid/artemis-ii-wallpapers/blob/375dfa5547e517ff57ca98dacb3d3076a38bc189/landscape/16_9/3840x2160/artemis-ii-earth-terminator-sliver.jpg) |
+| [artemis-ii-capsule-moon-earth.jpg](space/artemis-ii/artemis-ii-capsule-moon-earth.jpg) | 3840×2160 | [JadenMajid / NASA](https://github.com/JadenMajid/artemis-ii-wallpapers/blob/375dfa5547e517ff57ca98dacb3d3076a38bc189/landscape/16_9/3840x2160/artemis-ii-capsule-moon-earth.jpg) |
+| [artemis-ii-lunar-terminator.jpg](space/artemis-ii/artemis-ii-lunar-terminator.jpg) | 3840×2160 | [JadenMajid / NASA](https://github.com/JadenMajid/artemis-ii-wallpapers/blob/375dfa5547e517ff57ca98dacb3d3076a38bc189/landscape/16_9/3840x2160/artemis-ii-lunar-terminator.jpg) |
+| [artemis-ii-moon-horizon.jpg](space/artemis-ii/artemis-ii-moon-horizon.jpg) | 3840×2160 | [JadenMajid / NASA](https://github.com/JadenMajid/artemis-ii-wallpapers/blob/375dfa5547e517ff57ca98dacb3d3076a38bc189/landscape/16_9/3840x2160/artemis-ii-moon-horizon.jpg) |
+| [artemis-ii-earthset-close.jpg](space/artemis-ii/artemis-ii-earthset-close.jpg) | 3840×2160 | [JadenMajid / NASA](https://github.com/JadenMajid/artemis-ii-wallpapers/blob/375dfa5547e517ff57ca98dacb3d3076a38bc189/landscape/16_9/3840x2160/artemis-ii-earthset-close.jpg) |
+| [artemis-ii-solar-eclipse.jpg](space/artemis-ii/artemis-ii-solar-eclipse.jpg) | 3840×2160 | [JadenMajid / NASA](https://github.com/JadenMajid/artemis-ii-wallpapers/blob/375dfa5547e517ff57ca98dacb3d3076a38bc189/landscape/16_9/3840x2160/artemis-ii-solar-eclipse.jpg) |
+| [artemis-ii-solar-eclipse-bw.jpg](space/artemis-ii/artemis-ii-solar-eclipse-bw.jpg) | 3840×2160 | [JadenMajid / NASA](https://github.com/JadenMajid/artemis-ii-wallpapers/blob/375dfa5547e517ff57ca98dacb3d3076a38bc189/landscape/16_9/3840x2160/artemis-ii-solar-eclipse-bw.jpg) |
 | [01-AuroraBorealis-jms2rIn.jpeg](space/01-AuroraBorealis-jms2rIn.jpeg) | 2048x1152 | [Imgur](https://i.imgur.com/jms2rIn.jpeg) |
 | [02-AuroraBorealis2-z2VbS7I.jpeg](space/02-AuroraBorealis2-z2VbS7I.jpeg) | 2048x1152 | [Imgur](https://i.imgur.com/z2VbS7I.jpeg) |
 | [03-AuroraBorealis3-3XWFMbL.jpeg](space/03-AuroraBorealis3-3XWFMbL.jpeg) | 2048x1152 | [Imgur](https://i.imgur.com/3XWFMbL.jpeg) |
