@@ -144,7 +144,7 @@ Photography from the [NASA Image and Video Library](https://images.nasa.gov/). [
 <td align="center" width="33%"><a href="space/60-SpaceShuttle6-J8Oqyyd.jpeg"><img src="previews/space/60.jpg" alt="Space Shuttle 6" width="300"></a><br>60 · Space Shuttle 6</td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="space/61-Space-8dLfr3Y.jpeg"><img src="previews/space/61.jpg" alt="Space" width="300"></a><br>61 · Space</td>
+<td align="center" width="33%"><a href="space/61-Space-8dLfr3Y.jpeg"><img src="previews/space/61.jpg" alt="Richard Gordon inside Gemini XI" width="300"></a><br>61 · Gemini XI · <a href="https://tothemoon.ser.asu.edu/data_g/G11/Hasselblad-SuperWideAngle/full/S66-54653_G11-S_f.png">Uncropped scan</a></td>
 <td align="center" width="33%"><a href="space/62-SpaceShuttle3-JD579X5.jpeg"><img src="previews/space/62.jpg" alt="Space Shuttle 3" width="300"></a><br>62 · Space Shuttle 3</td>
 <td align="center" width="33%"><a href="space/63-Nasa-KfjIkcu.jpeg"><img src="previews/space/63.jpg" alt="Nasa" width="300"></a><br>63 · Nasa</td>
 </tr>
@@ -1334,7 +1334,7 @@ Originals are saved as supplied by each source. Only the previews are resized. R
 | [58-SpaceShuttle-YseOPg6.jpeg](space/58-SpaceShuttle-YseOPg6.jpeg) | 2048x1152 | [Imgur](https://i.imgur.com/YseOPg6.jpeg) |
 | [59-Spaceshuttle5-ekFT3Iq.jpeg](space/59-Spaceshuttle5-ekFT3Iq.jpeg) | 2048x1152 | [Imgur](https://i.imgur.com/ekFT3Iq.jpeg) |
 | [60-SpaceShuttle6-J8Oqyyd.jpeg](space/60-SpaceShuttle6-J8Oqyyd.jpeg) | 2048x1280 | [Imgur](https://i.imgur.com/J8Oqyyd.jpeg) |
-| [61-Space-8dLfr3Y.jpeg](space/61-Space-8dLfr3Y.jpeg) | 2048x1152 | [Imgur](https://i.imgur.com/8dLfr3Y.jpeg) |
+| [61-Space-8dLfr3Y.jpeg](space/61-Space-8dLfr3Y.jpeg) | 2048x1152 | [Imgur](https://i.imgur.com/8dLfr3Y.jpeg) · [NASA S66-54653](https://commons.wikimedia.org/wiki/File:S66-54653_PR.jpg) · [Full frame (4410 × 4600 PNG)](https://tothemoon.ser.asu.edu/data_g/G11/Hasselblad-SuperWideAngle/full/S66-54653_G11-S_f.png) · [TIFF](https://tothemoon.ser.asu.edu/data_g/G11/Hasselblad-SuperWideAngle/raw/S66-54653_G11-S.tif) |
 | [62-SpaceShuttle3-JD579X5.jpeg](space/62-SpaceShuttle3-JD579X5.jpeg) | 2048x1152 | [Imgur](https://i.imgur.com/JD579X5.jpeg) |
 | [63-Nasa-KfjIkcu.jpeg](space/63-Nasa-KfjIkcu.jpeg) | 2048x1360 | [Imgur](https://i.imgur.com/KfjIkcu.jpeg) |
 | [64-Earth7-kDUYC21.jpeg](space/64-Earth7-kDUYC21.jpeg) | 2048x1360 | [Imgur](https://i.imgur.com/kDUYC21.jpeg) |
